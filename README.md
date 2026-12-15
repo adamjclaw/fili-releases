@@ -1,22 +1,20 @@
-# Fili Desktop Helper Releases
+# Fili desktop releases
 
-Off-host Ed25519-signed releases of `fili-helper` and the pinned release verification key (`fili-release.pub`, SHA-256: `6ae1b33441b03a4eec55047929f2b16e71ff1deca5278bc925352a695db88f19`).
+[Get started with Fili](https://fili-ai.com/setup) · [Latest release](https://github.com/adamjclaw/fili-releases/releases/latest)
 
-## Verify and Install (macOS Apple Silicon — v1.1.0)
+Version 1.3.0 supports Macs with Apple silicon. You’ll need Xcode Command Line Tools, system Python 3.8 or later at `/usr/bin/python3`, and an unlocked Keychain.
 
-1. Download `fili-helper-v1.1.0-macos-arm64.tar.gz` and `SHA256SUMS` from the [latest release](https://github.com/adamjclaw/fili-releases/releases/latest).
-2. Verify the archive checksum and unpack:
+## Connect from chat
 
-```sh
-shasum -a 256 -c SHA256SUMS --ignore-missing
-tar -xzf fili-helper-v1.1.0-macos-arm64.tar.gz
-```
+1. Open Codex, Claude Code or Antigravity on your Mac and paste the prompt below.
+2. Sign in with Google if asked. Approve only if the app, device, requested access and code match your chat.
+3. Return to chat to finish setup. Restart your app. In Codex, review the Fili hooks in `/hooks`.
+4. In a new chat in `~/fili-personal/`, ask your bot to check memory access. After a completed turn, ask it to verify that the turn was saved. Verify capture in Antigravity before relying on it.
 
-3. Verify the Ed25519 bundle signature and install `~/.local/bin/fili-helper` and `~/fili-personal/`:
+> Set up Fili for this app using https://fili-ai.com/setup. Open the authorization page for me and verify the connection. If setup isn't supported here, show me the closest supported option.
 
-```sh
-./release-bundle/fili-helper install ./release-bundle --public-key ./fili-release.pub
-export PATH="$HOME/.local/bin:$PATH"
-```
+## Verify the download
 
-4. Copy the one-time pairing command from your Fili portal and approve your computer in the browser.
+The [installer](https://fili-ai.com/setup#install) downloads `fili-macos-arm64.zip` and checks the Ed25519 signature and file hashes before installing. For manual verification, verify `SHA256SUMS.sig` against `SHA256SUMS` with your trusted Fili release key, then compare the ZIP digest.
+
+The SHA-256 fingerprint of the 32-byte public key `fili-release.pub` is `6ae1b33441b03a4eec55047929f2b16e71ff1deca5278bc925352a695db88f19`.
