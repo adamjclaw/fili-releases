@@ -2,7 +2,9 @@
 
 [Get started with Fili](https://fili-ai.com/setup) · [Latest release](https://github.com/adamjclaw/fili-releases/releases/latest)
 
-Version 1.4.0 supports Macs with Apple silicon. You’ll need Xcode Command Line Tools, system Python 3.8 or later at `/usr/bin/python3`, and an unlocked Keychain.
+Version 1.4.2 supports Macs with Apple silicon. You’ll need Xcode Command Line Tools, system Python 3.8 or later at `/usr/bin/python3`, and an unlocked Keychain.
+
+To upgrade an earlier installation, rerun the signed command at [Setup](https://fili-ai.com/setup). Existing updaters cannot verify this release’s new manifest marker.
 
 ## Connect from chat
 
