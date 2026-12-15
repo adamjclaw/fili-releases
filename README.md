@@ -2,7 +2,7 @@
 
 [Get started with Fili](https://fili-ai.com/setup) · [Latest release](https://github.com/adamjclaw/fili-releases/releases/latest)
 
-Version 1.3.0 supports Macs with Apple silicon. You’ll need Xcode Command Line Tools, system Python 3.8 or later at `/usr/bin/python3`, and an unlocked Keychain.
+Version 1.4.0 supports Macs with Apple silicon. You’ll need Xcode Command Line Tools, system Python 3.8 or later at `/usr/bin/python3`, and an unlocked Keychain.
 
 ## Connect from chat
 
@@ -13,8 +13,15 @@ Version 1.3.0 supports Macs with Apple silicon. You’ll need Xcode Command Line
 
 > Set up Fili for this app using https://fili-ai.com/setup. Open the authorization page for me and verify the connection. If setup isn't supported here, show me the closest supported option.
 
+## Hosted connections and uploads
+
+For compatible remote MCP clients use `https://fili-ai.com/mcp`. Approve each app separately, then ask it to verify access. Existing tenant links still work. An app that can recall a note may need separate permission to upload a document. Automatic capture depends on the client and workspace.
+
+[Upload to Fili](https://fili-ai.com/upload) takes you through sign-in before you choose a file. Ask your agent to check the receipt after sending anything. A queued receipt means processing is still pending.
+
 ## Verify the download
 
 The [installer](https://fili-ai.com/setup#install) downloads `fili-macos-arm64.zip` and checks the Ed25519 signature and file hashes before installing. For manual verification, verify `SHA256SUMS.sig` against `SHA256SUMS` with your trusted Fili release key, then compare the ZIP digest.
 
 The SHA-256 fingerprint of the 32-byte public key `fili-release.pub` is `6ae1b33441b03a4eec55047929f2b16e71ff1deca5278bc925352a695db88f19`.
+
